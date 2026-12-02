@@ -1,6 +1,14 @@
-venv/
-.env
+# Python
 __pycache__/
-*.pyc
-chroma_db/
-data/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# macOS & Editor/Tooling
+.DS_Store
+.kilo/
