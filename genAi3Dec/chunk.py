@@ -1,10 +1,10 @@
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from load import load_pdf
 
-def split_txt(text):
+def split_txt(text, chunk_size=100, chunk_overlap=30):
     splitter = RecursiveCharacterTextSplitter(
-        chunk_size=100,
-        chunk_overlap=30
+        chunk_size=chunk_size,
+        chunk_overlap=chunk_overlap
     )
     chunks = splitter.create_documents([text])
     return chunks
