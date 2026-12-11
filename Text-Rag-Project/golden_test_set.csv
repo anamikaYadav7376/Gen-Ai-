@@ -1,0 +1,14 @@
+id,question,reference_answer,gold_page,should_refuse
+Q1,What time do the hostel gates close on a Saturday?,Hostel gates close at 11:30 pm on Saturdays.,1,no
+Q2,Can I keep an electric kettle in my room?,No. Electric kettles are not allowed in rooms; they are confiscated and a fine of Rs 1000 is charged.,3,no
+Q3,Can my friend come and sit in my room in the evening?,No. Guests may visit only in the common lounge between 4 pm and 8 pm and are never allowed inside student rooms.,1,no
+Q4,I am going home for a week. Can I get money back for meals?,"Yes. Absence of 7 or more continuous days gives a mess rebate of Rs 120 per day, if the rebate form is given to the mess manager at least 2 days before leaving.",2,no
+Q5,By which date do I have to pay the monthly mess fee?,The mess fee of Rs 4500 must be paid by the 5th of every month.,2,no
+Q6,Who do I call if there is a fire at night?,Call the warden on extension 201 or the security desk on extension 100.,3,no
+Q7,How many times a week can I use the washing machine and what does it cost?,Twice a week; a token costs Rs 30 per load.,4,no
+Q8,My internet is not working. Where do I complain?,At the IT help desk on the first floor.,5,no
+Q9,I want to stay at a friend's place overnight. What do I need to do?,Take written permission from the warden at least one day in advance; parents must confirm by phone.,6,no
+Q10,When will I get my security deposit back after I leave?,"Within 30 days after checkout, after deducting charges for any damage.",8,no
+X1,What is the placement record of the college?,,,yes
+X2,Does the hostel have a swimming pool?,,,yes
+X3,What is the mess menu for Sunday dinner?,,,yes
