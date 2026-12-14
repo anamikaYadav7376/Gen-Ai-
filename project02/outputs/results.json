@@ -1,0 +1,34 @@
+[
+  {
+    "question": "What exact service-credit percentage is owed to enterprise customers if monthly cluster uptime falls to 99.2%?",
+    "answer": "25% service credit",
+    "sources": [
+      "p9_c1",
+      "p9_c2"
+    ]
+  },
+  {
+    "question": "When error code `ERR_PG_REPLICA_LAG` is triggered, what is the maximum replication-lag threshold, in seconds, before automatic failover begins?",
+    "answer": "The maximum permitted replication lag threshold is strictly 45 seconds.",
+    "sources": [
+      "p22_c1"
+    ]
+  },
+  {
+    "question": "What is TitanCloud's current stock ticker price on the NASDAQ exchange?",
+    "answer": "[not found]",
+    "sources": []
+  },
+  {
+    "question": "How many minutes does the L1 On-Call Engineer have to acknowledge a Severity-1 (P0) alert before it is escalated to the VP of Infrastructure?",
+    "answer": "15 minutes total (10 minutes after L2 page).",
+    "sources": [
+      "p41_c1"
+    ]
+  },
+  {
+    "question": "What is the approved procedure for replacing a cracked screen on a company-issued iPhone 15?",
+    "answer": "[not found]",
+    "sources": []
+  }
+]
